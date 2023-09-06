@@ -1,4 +1,4 @@
-# Práctica No. 6
+# Práctica No. 5
 
 1. Creé una imagen con base de **Ubuntu** que haga ping a **google.com** por defecto.
 
